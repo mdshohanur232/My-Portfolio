@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Floating Volume Controller</string>
+    <string name="notification_channel_name">Floating Volume Service</string>
+    <string name="notification_channel_description">Keeps the floating volume control icon active on top of other apps</string>
+    <string name="notification_title">Floating Volume Active</string>
+    <string name="notification_text">Tap the floating button anytime to adjust volume</string>
+    <string name="notification_action_stop">Stop</string>
+    <string name="notification_action_settings">Settings</string>
+    <string name="overlay_icon_description">Floating volume controller button</string>
+    <string name="overlay_panel_description">Floating volume control panel</string>
+    <string name="volume_up">Increase volume</string>
+    <string name="volume_down">Decrease volume</string>
+    <string name="mute_toggle">Toggle mute</string>
+    <string name="drag_panel_handle">Drag volume panel</string>
+    <string name="close_panel">Close volume panel</string>
+    <string name="stream_media">Media</string>
+    <string name="stream_ringtone">Ringtone</string>
+    <string name="stream_alarm">Alarm</string>
+    <string name="permission_overlay_title">Display Over Other Apps</string>
+    <string name="permission_overlay_desc">Required so the floating volume button stays visible above browsers, games, and video apps.</string>
+    <string name="permission_notifications_title">Service Notification</string>
+    <string name="permission_notifications_desc">Required on Android 13+ so the foreground service stays alive reliably without being killed.</string>
+    <string name="permission_grant">Grant Permission</string>
+    <string name="permission_granted">Granted</string>
+</resources>
